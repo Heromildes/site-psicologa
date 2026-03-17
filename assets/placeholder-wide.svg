@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder horizontal</title>
+  <desc id="desc">Imagem temporária horizontal para destaque ou contato.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf9f6" />
+      <stop offset="100%" stop-color="#d6d5d1" />
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="900" fill="url(#bg)" />
+  <g fill="none" stroke="#9c8871" stroke-width="12" opacity="0.82">
+    <rect x="95" y="95" width="1210" height="710" rx="36" />
+    <circle cx="700" cy="350" r="140" />
+    <path d="M470 705c58-142 157-213 230-213s172 71 230 213" />
+  </g>
+  <g fill="#5b4737" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="700" y="785" font-size="40" font-weight="700">Substituir pela foto final</text>
+    <text x="700" y="835" font-size="26">Formato horizontal sugerido</text>
+  </g>
+</svg>
